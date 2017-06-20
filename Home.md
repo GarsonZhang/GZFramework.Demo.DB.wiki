@@ -28,7 +28,7 @@
    * 运行`test_System`数据库中的存储过程`_DataInitialization`初始化一个管理员账号：admin  密码：888888
 
 8. 更新数据库
-   * 更新git仓库版本 ~$ git pull~
+   * 更新git仓库版本 `$ git pull`
    * 按照第6步选择要更新的数据库
 
 
