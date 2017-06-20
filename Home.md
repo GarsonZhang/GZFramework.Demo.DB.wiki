@@ -3,7 +3,7 @@
 1. 安装SQLServer(跳过)
 2. 安装SQL Source Control(跳过) 推荐版本>5.6
 3. 从github下载数据库版本到本地<br/>
-   ` $ git clone https://github.com/GarsonZhang/GZFramework.Demo.DB.git `
+   >` $ git clone https://github.com/GarsonZhang/GZFramework.Demo.DB.git `
 4. 创建数据库` test_System `
 5. 设置` test_System `数据库的`Link SQL Source LINKS`
    * 右键`test_System`数据库选择`Link database to source control`<br/>
